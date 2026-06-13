@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+:root {
+  --navy: #0A2342;
+  --gold: #E8A624;
+  --bg: #F0F4FA;
+}
+
+body {
+  background: var(--bg);
+  font-family: var(--font-cairo), Arial, sans-serif;
+}
